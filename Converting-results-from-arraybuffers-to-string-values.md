@@ -1,4 +1,4 @@
-```
+```javascript
 test6 = function(){
     database.query("select id, name from users order by name", 
         function (err, rs) {

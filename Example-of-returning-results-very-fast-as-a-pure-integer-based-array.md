@@ -1,4 +1,4 @@
-i.e. Not returning objects nor having to include their field names for each and every row
+i.e. not returning objects nor having to include their field names for each and every row
 
     Database.prototype.queryArray = function(query, params, callback) {
        var _self = this, custom;    

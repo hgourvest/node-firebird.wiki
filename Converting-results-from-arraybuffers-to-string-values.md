@@ -20,7 +20,7 @@ test6 = function(){
 };
 ```
 [converting-between-strings-and-arraybuffers] (http://stackoverflow.com/questions/6965107/converting-between-strings-and-arraybuffers)
-```
+```javascript
 function ab2str(buf) {
    return String.fromCharCode.apply(null, new Uint16Array(buf));
 }

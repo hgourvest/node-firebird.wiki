@@ -38,7 +38,7 @@ var
          line = lines[i].replace(/(?:\\[rn])+/g, "");      
          a = line.split(',');
 
-         if (a.length===20)
+         if (a.length<20)
             postRow(i+1);
          else
          {
